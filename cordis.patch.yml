@@ -1,0 +1,6 @@
+# dsh-tts profile patch layer — register the plugin with the harness.
+# The browser half is picked up through the package's dsh.client declaration;
+# the host half mounts the /dsh-tts-api routes.
+- insert:
+    - id: dsh-tts
+      name: 'dsh-tts'
